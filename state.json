@@ -281,7 +281,7 @@
       "in_queue": true,
       "last_evidence_at": "2026-11-28T19:50:20Z",
       "last_review_at": "",
-      "last_seen_at": "2026-12-03T13:45:43Z",
+      "last_seen_at": "2026-12-04T08:32:46Z",
       "llm_runs_date": "",
       "llm_runs_today": 0,
       "message_count": 11,
@@ -335,7 +335,7 @@
       "in_queue": true,
       "last_evidence_at": "2026-11-28T19:50:16Z",
       "last_review_at": "",
-      "last_seen_at": "2026-12-03T13:45:26Z",
+      "last_seen_at": "2026-12-04T08:31:17Z",
       "llm_runs_date": "",
       "llm_runs_today": 0,
       "message_count": 3,
@@ -343,6 +343,6 @@
       "status": "New"
     }
   },
-  "updated_at": "2026-12-03T13:45:45Z",
+  "updated_at": "2026-12-04T08:33:06Z",
   "version": 1
 }
