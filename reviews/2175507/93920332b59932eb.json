@@ -96,8 +96,8 @@
           "note": null,
           "provenance": {
             "cache": "fresh",
-            "checked_at": "2026-12-04T17:23:46Z",
-            "duration_ms": 7261,
+            "checked_at": "2026-12-08T03:44:13Z",
+            "duration_ms": 1236,
             "locator": "https://api.launchpad.net/devel/ubuntu/+archive/primary?ws.op=getPublishedSources&source_name=casper&exact_match=true&distro_series=https%3A%2F%2Fapi.launchpad.net%2Fdevel%2Fubuntu%2Fjammy&status=Published&order_by_date=true",
             "method": "http_get",
             "raw_ref": "sha256:ed31a1e30ae1586a5f8fececfa3253a31f8f2060d71d6f58ad2a317ee5df9bad",
@@ -121,8 +121,8 @@
           "note": null,
           "provenance": {
             "cache": "fresh",
-            "checked_at": "2026-12-04T17:24:02Z",
-            "duration_ms": 95,
+            "checked_at": "2026-12-08T03:44:15Z",
+            "duration_ms": 109,
             "locator": "http://qa.ubuntuwire.org/rdepends/v1/jammy/source/src:casper",
             "method": "http_get",
             "raw_ref": "sha256:44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
@@ -144,11 +144,11 @@
           "note": null,
           "provenance": {
             "cache": "fresh",
-            "checked_at": "2026-12-04T17:24:02Z",
-            "duration_ms": 134,
+            "checked_at": "2026-12-08T03:44:14Z",
+            "duration_ms": 142,
             "locator": "http://qa.ubuntuwire.org/rdepends/v1/jammy/any/src:casper",
             "method": "http_get",
-            "raw_ref": "sha256:1040cadc05a2b5bfb9485a77ac1dd33734b3ed473fd89426d7cfa491b3915ac5",
+            "raw_ref": "sha256:d79be3a9b0ba1711444032c9022d43a200d8e517e16e5e5ae9f3fc957d7dcbf5",
             "raw_truncated": false,
             "source_id": "rdepends.binary"
           },
@@ -170,11 +170,11 @@
           "note": "seed index looks incomplete (index omits bash, coreutils, libc6, dpkg, which are on every Ubuntu image); the listed images are real but there may be more",
           "provenance": {
             "cache": "fresh",
-            "checked_at": "2026-12-04T17:24:01Z",
-            "duration_ms": 310,
+            "checked_at": "2026-12-08T03:44:14Z",
+            "duration_ms": 552,
             "locator": "http://qa.ubuntuwire.org/ubuntu-seeded-packages/seeded.json.gz",
             "method": "http_get",
-            "raw_ref": "sha256:a1179cc7149da8c84d54281e8ae06bcfdca6eecf35ad235ac67d55dc24990ddd",
+            "raw_ref": "sha256:74d37985bf9ef50603bd7f99be8ed417d9070f05890e50bec9ee742eb33b197b",
             "raw_truncated": false,
             "source_id": "seeds"
           },
@@ -205,7 +205,7 @@
       "note": "schedule page unavailable; dates approximated as release minus 8 weeks, which has been observed to be up to a week early",
       "provenance": {
         "cache": "none",
-        "checked_at": "2026-12-04T17:23:39Z",
+        "checked_at": "2026-12-08T03:44:12Z",
         "duration_ms": 0,
         "locator": "https://documentation.ubuntu.com/release-notes/22.04/schedule/",
         "method": "computed",
@@ -216,8 +216,8 @@
       "status": "OK",
       "value": {
         "days_bucket": "post-release",
-        "days_since_feature_freeze": 1744,
-        "days_to_release": -1688,
+        "days_since_feature_freeze": 1748,
+        "days_to_release": -1692,
         "derivation": "approximate",
         "feature_freeze": "2022-02-24",
         "freeze_window_elapsed_pct": 100,
@@ -271,14 +271,14 @@
     "left_queue_at": null
   },
   "provenance": {
-    "generated_at": "2026-12-04T17:24:35Z",
+    "generated_at": "2026-12-08T03:44:20Z",
     "harness": null,
     "lessons_hash": "sha256:4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
     "policy_hash": "sha256:b41aa8d294e09f3f2d49fab9cd306b8c8c8046be901a9260b3e4c407802d38ea",
     "policy_version": "1.0.0",
     "review_key": "sha256:3f1701432d5b14412a803b1d67eefd055a4f0fcae639e0df669e89c31a6711f5",
     "risk_algorithm_version": "risk/1.2.0",
-    "run_id": "run-20261204T172237Z",
+    "run_id": "run-20261208T034404Z",
     "tool_version": "0.1.0"
   },
   "record_id": "2175507/93920332b59932eb",
@@ -293,7 +293,7 @@
         "max_points": 20,
         "name": "release_posture",
         "points": 20,
-        "rationale": "LTS release, past final release, -1688 days to release, 100% through the freeze window"
+        "rationale": "LTS release, past final release, -1692 days to release, 100% through the freeze window"
       },
       {
         "evidence_refs": [
