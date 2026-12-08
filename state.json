@@ -278,7 +278,7 @@
       "decision": null,
       "discovered_via": "release-team-queue",
       "fingerprint": "sha256:1d04547bdcf09dbe94d642d0a05d518795b580f69fa3a27420f1e8221bee9cb7",
-      "in_queue": true,
+      "in_queue": false,
       "last_evidence_at": "2026-12-08T03:44:28Z",
       "last_review_at": "",
       "last_seen_at": "2026-12-08T03:44:22Z",
@@ -286,7 +286,7 @@
       "llm_runs_today": 0,
       "message_count": 11,
       "review_key": "sha256:ce49786f921adfe2b699ad517634eca438f91ad9e95c2321d671a064ff7c1f30",
-      "status": "Incomplete"
+      "status": "Expired"
     },
     "2169312": {
       "bug_id": 2169312,
@@ -335,7 +335,7 @@
       "in_queue": true,
       "last_evidence_at": "2026-12-08T03:44:20Z",
       "last_review_at": "",
-      "last_seen_at": "2026-12-08T03:44:08Z",
+      "last_seen_at": "2026-12-08T15:20:49Z",
       "llm_runs_date": "",
       "llm_runs_today": 0,
       "message_count": 3,
@@ -343,6 +343,6 @@
       "status": "New"
     }
   },
-  "updated_at": "2026-12-08T03:44:28Z",
+  "updated_at": "2026-12-08T15:21:15Z",
   "version": 1
 }
