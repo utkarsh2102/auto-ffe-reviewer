@@ -5,7 +5,7 @@
       "bug_id": 2175507,
       "build_rdepends": 0,
       "confidence": null,
-      "days_to_release": -1692,
+      "days_to_release": -1693,
       "decision": null,
       "decision_floor": "NEEDS_INFORMATION",
       "ffe_kind": "new-upstream",
@@ -22,7 +22,7 @@
       "rdepends": 3,
       "release_type": "LTS",
       "reporter": "kms2026",
-      "reviewed_at": "2026-12-08T03:44:20Z",
+      "reviewed_at": "2026-12-09T13:31:01Z",
       "risk_band": "HIGH",
       "risk_score": 57,
       "seeded": [
@@ -33,9 +33,7 @@
       "summary": null,
       "testing_corroborated": false,
       "title": "Rebuild LTS installation media (22.04, 24.04, 26.04) to mitigate CVE-2026-109518 during initial boot",
-      "unavailable": [
-        "calendar.schedule"
-      ],
+      "unavailable": [],
       "url": "https://bugs.launchpad.net/bugs/2175507",
       "version": "22.04"
     }
@@ -43,7 +41,7 @@
   "counts": {
     "approve": 0,
     "awaiting_flavour_ack": 0,
-    "evidence_incomplete": 1,
+    "evidence_incomplete": 0,
     "high_risk": 1,
     "needs_attention": 1,
     "needs_information": 0,
