@@ -335,7 +335,7 @@
       "in_queue": true,
       "last_evidence_at": "2026-12-17T03:27:49Z",
       "last_review_at": "",
-      "last_seen_at": "2026-12-17T16:52:25Z",
+      "last_seen_at": "2026-12-17T21:02:20Z",
       "llm_runs_date": "",
       "llm_runs_today": 0,
       "message_count": 3,
@@ -343,6 +343,6 @@
       "status": "New"
     }
   },
-  "updated_at": "2026-12-17T16:52:34Z",
+  "updated_at": "2026-12-17T21:02:29Z",
   "version": 1
 }
