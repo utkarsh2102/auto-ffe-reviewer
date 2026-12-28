@@ -1,0 +1,17 @@
+{
+  "archived": [],
+  "deferred_budget": [],
+  "errors": [],
+  "finished_at": "2026-12-28T21:03:12Z",
+  "lessons_learned": [],
+  "llm_calls": 0,
+  "process_gaps": [],
+  "queue_size": 1,
+  "reviewed": [],
+  "run_id": "run-20261228T210259Z",
+  "skipped_unchanged": [
+    2175507
+  ],
+  "started_at": "2026-12-28T21:02:59Z",
+  "unavailable_sources": []
+}
